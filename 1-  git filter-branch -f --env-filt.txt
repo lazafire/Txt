@@ -1,0 +1,25 @@
+1-  git filter-branch -f --env-filter "GIT_AUTHOR_NAME='Carlosfire668' GIT_AUTHOR_EMAIL='CarlosEduardo07171@outlook.com' 	GIT_COMMITTER_NAME='Carlosfire668' GIT_COMMITTER_EMAIL='CarlosEduardo07171@outlook.com'" HEAD
+2---git remote set-url origin https://github.com/Carlosfire668/Real-time-chat
+3---git push --all
+
+
+1.make repository on git
+2.go commit folder-run git bash
+3.git init 
+4.git add README.md
+5.git commit -m "first commit"
+	 Author identity unknown
+
+*** Please tell me who you are.
+
+Run git config --global user.email "you@example.com"
+    git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+6.git branch -M main
+7.git remote add origin https://github.com/Carlosfire668/Real-time-chat
+if origin exist- git remote -v
+		 git remove remove origin
+8.git push -u origin main

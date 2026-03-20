@@ -1,0 +1,14 @@
+code --version
+code --install-extension ms-python.python
+code --install-extension ms-python.vscode-pylance
+code --install-extension ms-toolsai.jupyter
+code --install-extension njpwerner.autodocstring
+code --install-extension littlefoxteam.vscode-python-test-adapter
+code --install-extension ms-python.black-formatter
+code --install-extension ms-python.isort
+code --install-extension ms-python.flake8
+code --install-extension eamodio.gitlens
+code --install-extension usernamehw.errorlens
+code --install-extension formulahendry.code-runner
+code --install-extension charliermarsh.ruff
+code --install-extension tamasfe.even-better-toml
